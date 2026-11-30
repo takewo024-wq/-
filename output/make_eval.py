@@ -181,7 +181,7 @@ for cat, no, item, ans, comment in rows:
 ws.column_dimensions["A"].width = 16
 ws.column_dimensions["B"].width = 5
 ws.column_dimensions["C"].width = 55
-ws.column_dimensions["D"].width = 10
+ws.column_dimensions["D"].width = 14
 ws.column_dimensions["E"].width = 60
 
 ws.freeze_panes = "A4"
